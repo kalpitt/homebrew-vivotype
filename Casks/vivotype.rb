@@ -1,6 +1,6 @@
 cask "vivotype" do
   version "0.1.0"
-  sha256 "2c6037e40fe70374cdef59f99c90b015eb95281a72dacba65fa4e4ff0346352c"
+  sha256 "99f3e5976181f7c98eb78cbca791d40b7e343daef870032cb671ac938a19c494"
 
   url "https://github.com/kalpitt/VivoType/releases/download/v#{version}/VivoType-v#{version}.zip"
   name "VivoType"
